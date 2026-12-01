@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="/javascript/link-js-file.js" defer></script>
+    <title>How To Link Javascript File</title>
+  </head>
+  <body>
+    <h1>This is my personal practice of how to link javascript file to html</h1>
+    <p>
+      After learning from Jonas' course of how to link javascript file to html,
+      and after my personal research, I understood that JS files needs to be
+      linked to HTML document so that when the browser is running the HTML file,
+      it can be aware that such files exists, loads and runs it
+    </p>
+
+    <p>
+      At first, I wondered why it must be linked to the html file and understood
+      that html files are the first and only file the browser can access - it
+      can't access css, js or any other file of the website thus why they're
+      linked to HTML document.
+    </p>
+
+    <p>
+      JavaScript files can be linked to HTML using the script tag in two ways:
+    </p>
+
+    <ul>
+      <li>In HTML's head element</li>
+      <li>Before the closing tag of HTML's body element</li>
+    </ul>
+
+    <p>
+      Between the two ways, the industry accepted or best practice way of
+      linking JS to html is in the body element using the defer attribute.
+      Putting it in the head element makes the browser to see that there's a JS
+      file linked to the document and the defer attribute tells the browser to
+      download the external js file while parsing the HTML code and only run the
+      js files after the HTML files have been completely parsed.
+    </p>
+
+    <!-- <script src="/javascript/link-js-file.js"></script> -->
+  </body>
+</html>
