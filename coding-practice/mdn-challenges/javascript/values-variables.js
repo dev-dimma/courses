@@ -1,3 +1,6 @@
+//My Understanding
+//A value is the smallest unit of information in a program and a variable is a container for that value for easy identification, retrieval and use.
+
 //Variable declaration : creating a variable without a value
 let myName;
 let myAge;
@@ -16,7 +19,7 @@ myAge = 34;
 myBirthYear = 1992;
 console.log(myName, myAge, myBirthYear, myFavoriteHuman);
 
-//Values & Variables With Other Concepts
+//Values & Variables Practice With Other Concepts
 const firstButton = document.querySelector("#first-button");
 const firstHeading = document.querySelector("#first-heading");
 
