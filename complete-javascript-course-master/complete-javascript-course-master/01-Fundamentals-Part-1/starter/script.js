@@ -1,6 +1,5 @@
 // let js = "Amazing";
 // if (js === "Amazing") alert("JS is FUN");
-
 // console.log(40 + 8 + 23 - 10);
 
 // VALUES & VARIABLES
@@ -27,3 +26,27 @@ let job1 = "programmer";
 let job2 = "teacher";
 
 console.log(myFirstJob);
+
+/////////////////////////////////////////////////////////////////
+// DATA TYPES
+let javascriptIsFun = true;
+console.log(javascriptIsFun); //boolean data type
+
+console.log(typeof true);
+console.log(typeof javascriptIsFun);
+console.log(typeof 23); //number data type
+console.log(typeof "Jonas");
+
+//reassignment of another value of a different data type
+javascriptIsFun = "YES!";
+console.log(typeof javascriptIsFun); //string data type
+
+let year;
+console.log(year);
+console.log(typeof year); //undefined data type
+
+year = 1991;
+console.log(typeof year);
+
+//the null bug: instead of returning null as it's data type as "undefined" does, it returns object
+console.log(typeof null);
